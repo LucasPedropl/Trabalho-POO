@@ -1,0 +1,21 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "java",
+			"name": "Launch Aplicacao (Ant build)",
+			"request": "launch",
+			"mainClass": "main.Aplicacao",
+			"projectName": "",
+			"preLaunchTask": "Ant: build"
+		},
+		{
+			"type": "java",
+			"name": "Launch Aplicacao (javac compile)",
+			"request": "launch",
+			"mainClass": "main.Aplicacao",
+			"projectName": "",
+			"preLaunchTask": "Compile (javac) - generate sources"
+		}
+	]
+}

@@ -47,7 +47,7 @@ public class Validador {
     public static boolean validarAno(String ano) {
         try {
             int anoInt = Integer.parseInt(ano);
-            return anoInt >= 1000 && anoInt <= 2024;
+            return anoInt >= 0 && anoInt <= 2025;
         } catch (NumberFormatException e) {
             return false;
         }

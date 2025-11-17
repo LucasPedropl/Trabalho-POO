@@ -1,0 +1,10 @@
+{
+	"terminal.integrated.defaultProfile.windows": "PowerShell",
+	"java.format.settings.url": "",
+	"java.format.settings.profile": "",
+	"files.eol": "\n",
+	"java.project.referencedLibraries": [
+		"lib/**/*.jar",
+		"src/lib/postgresql-42.7.8.jar"
+	]
+}

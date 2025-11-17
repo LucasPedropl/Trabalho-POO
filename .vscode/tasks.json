@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Ant: build",
+			"type": "shell",
+			"command": "ant",
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Aplicacao",
+			"type": "shell",
+			"command": "java -cp build\\classes main.Aplicacao",
+			"group": "none",
+			"dependsOn": "Ant: build",
+			"problemMatcher": []
+		},
+		{
+			"label": "Compile (javac) - generate sources",
+			"type": "shell",
+			"command": "powershell -NoProfile -Command \"Get-ChildItem -Path .\\src -Recurse -Filter '*.java' | ForEach-Object { $_.FullName } > sources.txt; javac -d .\\build\\classes @sources.txt; Remove-Item sources.txt\"",
+			"group": "build",
+			"problemMatcher": []
+		}
+	]
+}
